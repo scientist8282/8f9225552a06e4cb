@@ -1,0 +1,359 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.66,0:00:02.52,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:00:02.62,0:00:04.44,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:00:04.54,0:00:05.15,Default,,0,0,0,,>> ♪ I USED TO GO TO A HUMAN
+Dialogue: 0,0:00:05.24,0:00:05.82,Default,,0,0,0,,SCHOOL WHERE EVERYONE WAS THE
+Dialogue: 0,0:00:05.91,0:00:06.81,Default,,0,0,0,,SAME, NOW I GO TO AN ANIMAL
+Dialogue: 0,0:00:06.91,0:00:07.90,Default,,0,0,0,,SCHOOL CAUSE LYON'S MY LAST
+Dialogue: 0,0:00:07.99,0:00:10.32,Default,,0,0,0,,NAME, MY GYM PARTNER IS A MONKEY
+Dialogue: 0,0:00:10.42,0:00:11.25,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:11.35,0:00:12.98,Default,,0,0,0,,>> MY GYM PARTNER IS A MONKEY
+Dialogue: 0,0:00:13.08,0:00:14.01,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:14.10,0:00:14.74,Default,,0,0,0,,>> BULL SHARK, PORCUPINE,
+Dialogue: 0,0:00:14.83,0:00:15.37,Default,,0,0,0,,I DON'T KNOW WHAT,
+Dialogue: 0,0:00:15.47,0:00:16.02,Default,,0,0,0,,GOING TO THIS SCHOOL'S
+Dialogue: 0,0:00:16.11,0:00:16.65,Default,,0,0,0,,A PAIN IN THE-- ♪
+Dialogue: 0,0:00:16.75,0:00:17.39,Default,,0,0,0,,>> ADAM!
+Dialogue: 0,0:00:17.49,0:00:18.64,Default,,0,0,0,,>> WHAT? I WAS GONNA SAY "NECK."
+Dialogue: 0,0:00:18.73,0:00:19.59,Default,,0,0,0,,>> OH, THAT'S OK, THEN.
+Dialogue: 0,0:00:19.69,0:00:21.16,Default,,0,0,0,,>> ♪ MY GYM PARTNER IS A MONKEY
+Dialogue: 0,0:00:21.26,0:00:22.16,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:22.25,0:00:23.88,Default,,0,0,0,,>> MY GYM PARTNER IS A MONKEY
+Dialogue: 0,0:00:23.98,0:00:24.94,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:25.03,0:00:26.69,Default,,0,0,0,,>> MY GYM PARTNER IS A MONKEY
+Dialogue: 0,0:00:26.79,0:00:27.72,Default,,0,0,0,,>> MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:27.81,0:00:32.13,Default,,0,0,0,,>> MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:41.08,0:00:43.64,Default,,0,0,0,,[SCHOOL BELL RINGS]
+Dialogue: 0,0:00:43.73,0:00:45.49,Default,,0,0,0,,>> STUDENTS, SINCE YOU HAVE
+Dialogue: 0,0:00:45.59,0:00:48.02,Default,,0,0,0,,ALREADY DIGESTED THE WORKS OF
+Dialogue: 0,0:00:48.11,0:00:50.03,Default,,0,0,0,,SHAKESPEARE, WE ARE MOVING ON
+Dialogue: 0,0:00:50.13,0:00:51.92,Default,,0,0,0,,TO THE 19th CENTURY.
+Dialogue: 0,0:00:52.01,0:00:52.90,Default,,0,0,0,,WE WILL START WITH HERMAN
+Dialogue: 0,0:00:53.00,0:00:54.79,Default,,0,0,0,,MELVILLE'S CLASSIC TALE
+Dialogue: 0,0:00:54.89,0:00:57.10,Default,,0,0,0,,OF AN INNOCENT WHALE BEING
+Dialogue: 0,0:00:57.19,0:00:59.40,Default,,0,0,0,,STALKED BY A MAD PIRATE--
+Dialogue: 0,0:00:59.49,0:01:00.61,Default,,0,0,0,,"MOBY DICK."
+Dialogue: 0,0:01:00.71,0:01:02.41,Default,,0,0,0,,>> [GROANING]
+Dialogue: 0,0:01:02.50,0:01:03.14,Default,,0,0,0,,>> ALL RIGHT.
+Dialogue: 0,0:01:03.23,0:01:04.38,Default,,0,0,0,,NOW, NOW, QUIT THE GRIPING.
+Dialogue: 0,0:01:04.48,0:01:06.43,Default,,0,0,0,,THIS IS A GREAT BOOK.
+Dialogue: 0,0:01:06.53,0:01:08.22,Default,,0,0,0,,YOU'LL BE BEGGING ME FOR MORE.
+Dialogue: 0,0:01:08.32,0:01:09.50,Default,,0,0,0,,TRUST ME.
+Dialogue: 0,0:01:09.59,0:01:10.71,Default,,0,0,0,,>> [INDISTINCT]
+Dialogue: 0,0:01:10.81,0:01:13.02,Default,,0,0,0,,>> I SAID QUIT THE GRIPING.
+Dialogue: 0,0:01:13.11,0:01:14.81,Default,,0,0,0,,NOW, I-I KNOW IT'S A LOT TO CHEW
+Dialogue: 0,0:01:14.90,0:01:16.60,Default,,0,0,0,,ON, BUT I HAVE FAITH THAT YOU
+Dialogue: 0,0:01:16.69,0:01:18.22,Default,,0,0,0,,KIDS CAN DO THIS.
+Dialogue: 0,0:01:18.32,0:01:20.81,Default,,0,0,0,,>> [MUNCHING]
+Dialogue: 0,0:01:20.91,0:01:22.32,Default,,0,0,0,,[BURP]
+Dialogue: 0,0:01:22.41,0:01:24.55,Default,,0,0,0,,>> SLOW DOWN, NOW, NDUGU.
+Dialogue: 0,0:01:24.65,0:01:25.99,Default,,0,0,0,,CHEW YOUR BOOK.
+Dialogue: 0,0:01:26.09,0:01:28.49,Default,,0,0,0,,WE'RE NOT SPEED-READING HERE.
+Dialogue: 0,0:01:28.58,0:01:30.59,Default,,0,0,0,,MR. LYON, DO YOU HAVE
+Dialogue: 0,0:01:30.69,0:01:31.49,Default,,0,0,0,,SOMETHING AGAINST
+Dialogue: 0,0:01:31.59,0:01:32.71,Default,,0,0,0,,GOOD LITERATURE?
+Dialogue: 0,0:01:32.80,0:01:34.05,Default,,0,0,0,,>> I DON'T HAVE A BOOK.
+Dialogue: 0,0:01:34.15,0:01:35.21,Default,,0,0,0,,>> YEAH, ME EITHER.
+Dialogue: 0,0:01:35.30,0:01:36.07,Default,,0,0,0,,>> OR ME.
+Dialogue: 0,0:01:36.16,0:01:37.09,Default,,0,0,0,,>> AWW.
+Dialogue: 0,0:01:37.18,0:01:38.62,Default,,0,0,0,,THESE TEXTBOOK SHORTAGES
+Dialogue: 0,0:01:38.72,0:01:40.00,Default,,0,0,0,,ARE KILLING ME.
+Dialogue: 0,0:01:40.09,0:01:41.40,Default,,0,0,0,,IF YOU DON'T HAVE A BOOK, THEN
+Dialogue: 0,0:01:41.50,0:01:42.40,Default,,0,0,0,,YOU'LL HAVE TO SHARE WITH
+Dialogue: 0,0:01:42.49,0:01:43.26,Default,,0,0,0,,YOUR NEIGHBOR.
+Dialogue: 0,0:01:43.35,0:01:45.62,Default,,0,0,0,,>> [MUNCHING]
+Dialogue: 0,0:01:45.72,0:01:46.74,Default,,0,0,0,,[GULP]
+Dialogue: 0,0:01:46.84,0:01:47.67,Default,,0,0,0,,HEY, I WAS JUST GETTING
+Dialogue: 0,0:01:47.76,0:01:50.21,Default,,0,0,0,,TO THE GOOD PART!
+Dialogue: 0,0:01:55.21,0:01:56.81,Default,,0,0,0,,>> UHH. UHH.
+Dialogue: 0,0:01:56.91,0:01:58.00,Default,,0,0,0,,[MUNCHING]
+Dialogue: 0,0:01:58.09,0:01:59.37,Default,,0,0,0,,OH!
+Dialogue: 0,0:01:59.46,0:02:02.85,Default,,0,0,0,,I THINK I GOT A PAPER CUT.
+Dialogue: 0,0:02:02.95,0:02:04.55,Default,,0,0,0,,>> THAT WAS A GOOD BOOK.
+Dialogue: 0,0:02:04.64,0:02:05.53,Default,,0,0,0,,TOO BAD I'LL NEVER KNOW
+Dialogue: 0,0:02:05.63,0:02:06.56,Default,,0,0,0,,HOW IT ENDS.
+Dialogue: 0,0:02:06.66,0:02:07.78,Default,,0,0,0,,>> HEY, DON'T BLAME ME.
+Dialogue: 0,0:02:07.87,0:02:09.05,Default,,0,0,0,,I DIDN'T CREATE THE TEXTBOOK
+Dialogue: 0,0:02:09.15,0:02:10.62,Default,,0,0,0,,SHORTAGE.
+Dialogue: 0,0:02:10.72,0:02:11.49,Default,,0,0,0,,>> I KNOW.
+Dialogue: 0,0:02:11.58,0:02:12.99,Default,,0,0,0,,IT'S JUST THAT I'M SO HUNGRY
+Dialogue: 0,0:02:13.08,0:02:14.10,Default,,0,0,0,,FOR KNOWLEDGE.
+Dialogue: 0,0:02:14.20,0:02:15.38,Default,,0,0,0,,HOW DO THEY EXPECT US TO LEARN
+Dialogue: 0,0:02:15.48,0:02:16.76,Default,,0,0,0,,WITHOUT BOOKS?
+Dialogue: 0,0:02:16.86,0:02:17.92,Default,,0,0,0,,>> AN EXCELLENT QUESTION,
+Dialogue: 0,0:02:18.01,0:02:19.58,Default,,0,0,0,,MR. SPIDER MONKEY.
+Dialogue: 0,0:02:19.67,0:02:20.92,Default,,0,0,0,,WE NEED BOOKS,
+Dialogue: 0,0:02:21.01,0:02:23.38,Default,,0,0,0,,AND BOOKS COST MONEY,
+Dialogue: 0,0:02:23.47,0:02:25.45,Default,,0,0,0,,WHICH IS WHY IT'S TIME
+Dialogue: 0,0:02:25.55,0:02:26.89,Default,,0,0,0,,FOR THE ANNUAL SCHOOL
+Dialogue: 0,0:02:26.99,0:02:28.49,Default,,0,0,0,,SALES DRIVE.
+Dialogue: 0,0:02:28.59,0:02:30.54,Default,,0,0,0,,>> [GROANING]
+Dialogue: 0,0:02:30.63,0:02:32.55,Default,,0,0,0,,>> NOW, LOOK, I KNOW IT'S NOT
+Dialogue: 0,0:02:32.65,0:02:34.47,Default,,0,0,0,,FUN GOING DOOR-TO-DOOR IN
+Dialogue: 0,0:02:34.57,0:02:35.98,Default,,0,0,0,,STRANGE NEIGHBORHOODS OR HITTING
+Dialogue: 0,0:02:36.07,0:02:38.18,Default,,0,0,0,,UP DISTANT, MALODOROUS RELATIVES
+Dialogue: 0,0:02:38.27,0:02:39.97,Default,,0,0,0,,OR STANDING IN DARK, DANGEROUS
+Dialogue: 0,0:02:40.06,0:02:41.28,Default,,0,0,0,,PARKING LOTS LATE AT NIGHT
+Dialogue: 0,0:02:41.38,0:02:42.85,Default,,0,0,0,,TO SELL BOXES OF OVERPRICED
+Dialogue: 0,0:02:42.94,0:02:44.38,Default,,0,0,0,,CANDY JUST SO YOU CAN HAVE THE
+Dialogue: 0,0:02:44.48,0:02:46.40,Default,,0,0,0,,BASIC TOOLS FROM WHICH TO LEARN.
+Dialogue: 0,0:02:46.49,0:02:47.93,Default,,0,0,0,,BUT IT'S BECOME AN ECONOMIC
+Dialogue: 0,0:02:48.02,0:02:49.56,Default,,0,0,0,,NECESSITY IN THIS DAY OF LIMITED
+Dialogue: 0,0:02:49.65,0:02:51.41,Default,,0,0,0,,FUNDING, INCREASED WAGES, AND
+Dialogue: 0,0:02:51.51,0:02:53.27,Default,,0,0,0,,DRASTIC DECREASES IN THE
+Dialogue: 0,0:02:53.43,0:02:54.74,Default,,0,0,0,,ALLOWABLE MINIMUM TAX DEDUCTION
+Dialogue: 0,0:02:54.83,0:02:56.78,Default,,0,0,0,,FOR ENTERTAINMENT EXPENSES.
+Dialogue: 0,0:02:56.88,0:02:58.45,Default,,0,0,0,,>> HUH?
+Dialogue: 0,0:02:58.54,0:03:01.07,Default,,0,0,0,,>> PERHAPS I SHOULD LAY IT ON
+Dialogue: 0,0:03:01.16,0:03:02.82,Default,,0,0,0,,YOU KIDS IN A LANGUAGE
+Dialogue: 0,0:03:02.92,0:03:04.42,Default,,0,0,0,,YOU'LL UNDERSTAND.
+Dialogue: 0,0:03:04.52,0:03:07.59,Default,,0,0,0,,HIT IT, MRS. WARTHOG.
+Dialogue: 0,0:03:07.68,0:03:11.23,Default,,0,0,0,,[RAP MUSIC PLAYING]
+Dialogue: 0,0:03:11.33,0:03:14.06,Default,,0,0,0,,[SCRATCHING RECORD]
+Dialogue: 0,0:03:17.40,0:03:18.23,Default,,0,0,0,,>> ♪ WORD UP, YOUNG FOLK,
+Dialogue: 0,0:03:18.33,0:03:19.36,Default,,0,0,0,,MR. B. FROG IN THE HALL,
+Dialogue: 0,0:03:19.45,0:03:20.73,Default,,0,0,0,,I GOT A HIPPITY-HOPPITY
+Dialogue: 0,0:03:20.82,0:03:22.07,Default,,0,0,0,,SHOUT OUT TO YOU ALL,
+Dialogue: 0,0:03:22.17,0:03:23.74,Default,,0,0,0,,SCHOOL IS CERTAINLY LOADS OF
+Dialogue: 0,0:03:23.83,0:03:25.30,Default,,0,0,0,,FUN, BUT THE MAN WITH THE CASH
+Dialogue: 0,0:03:25.40,0:03:26.87,Default,,0,0,0,,HAS ALWAYS GOT US ON THE RUN
+Dialogue: 0,0:03:26.96,0:03:28.83,Default,,0,0,0,,>> [GRUNTING]
+Dialogue: 0,0:03:36.14,0:03:37.04,Default,,0,0,0,,>> YOU WANT BOOKS AND SUCH FOR
+Dialogue: 0,0:03:37.13,0:03:38.09,Default,,0,0,0,,LEARNING, WELL, HERE'S THE
+Dialogue: 0,0:03:38.18,0:03:39.27,Default,,0,0,0,,CATCH, WANT TO PLAY, YOU GOTTA
+Dialogue: 0,0:03:39.36,0:03:40.48,Default,,0,0,0,,PAY, TRANSLATION, COME UP WITH
+Dialogue: 0,0:03:40.58,0:03:41.80,Default,,0,0,0,,THE SCRATCH, SO WORD TO YOUR
+Dialogue: 0,0:03:41.89,0:03:43.20,Default,,0,0,0,,BROTHER AND SOUND THE BELL,
+Dialogue: 0,0:03:43.30,0:03:44.74,Default,,0,0,0,,EVERY KID AT CHUCKY D. HAS GOTTA
+Dialogue: 0,0:03:44.83,0:03:46.01,Default,,0,0,0,,SELL, SELL, SELL.
+Dialogue: 0,0:03:46.11,0:03:48.32,Default,,0,0,0,,>> SELL, SELL, SELL, SELL, SELL,
+Dialogue: 0,0:03:48.41,0:03:50.52,Default,,0,0,0,,SELL, SELL, SELL, SELL, SELL
+Dialogue: 0,0:03:50.62,0:03:51.29,Default,,0,0,0,,>> YOU GOTTA
+Dialogue: 0,0:03:51.45,0:03:53.21,Default,,0,0,0,,>> SELL, SELL, SELL, SELL, SELL
+Dialogue: 0,0:03:53.30,0:03:55.60,Default,,0,0,0,,SELL, SELL, SELL, SELL, SELL,
+Dialogue: 0,0:03:55.70,0:03:57.94,Default,,0,0,0,,SELL, SELL, SELL, SELL, SELL,
+Dialogue: 0,0:03:58.03,0:04:02.47,Default,,0,0,0,,SELL, SELL, SELL, SELL, SELL,
+Dialogue: 0,0:04:02.57,0:04:03.69,Default,,0,0,0,,>> IF YOU DO IT FOR THE SCHOOL,
+Dialogue: 0,0:04:03.79,0:04:07.66,Default,,0,0,0,,THINGS'LL BE REAL SWELL.
+Dialogue: 0,0:04:07.75,0:04:09.83,Default,,0,0,0,,RESPECT ♪
+Dialogue: 0,0:04:09.93,0:04:11.50,Default,,0,0,0,,[SNAPS FINGERS]
+Dialogue: 0,0:04:11.59,0:04:14.32,Default,,0,0,0,,[CRICKETS CHIRPING]
+Dialogue: 0,0:04:17.05,0:04:18.39,Default,,0,0,0,,>> SORRY.
+Dialogue: 0,0:04:18.49,0:04:19.96,Default,,0,0,0,,>> WELL, B.F., THAT WAS AS LAME
+Dialogue: 0,0:04:20.06,0:04:21.44,Default,,0,0,0,,AS I THOUGHT IT WOULD BE.
+Dialogue: 0,0:04:21.53,0:04:23.71,Default,,0,0,0,,>> UM, NEVER A GOOD IDEA TO TRY
+Dialogue: 0,0:04:23.80,0:04:26.71,Default,,0,0,0,,TO GET DOWN WITH THE KIDS.
+Dialogue: 0,0:04:26.81,0:04:28.70,Default,,0,0,0,,>> PERHAPS NOT, BUT MAYBE IF
+Dialogue: 0,0:04:28.79,0:04:30.93,Default,,0,0,0,,WE'D REHEARSED A LITTLE MORE.
+Dialogue: 0,0:04:31.03,0:04:33.40,Default,,0,0,0,,ANYWHO, IF EACH AND EVERY ONE OF
+Dialogue: 0,0:04:33.49,0:04:35.47,Default,,0,0,0,,YOU SELLS JUST ONE TUB OF THIS
+Dialogue: 0,0:04:35.57,0:04:37.26,Default,,0,0,0,,DISCOUNT CANDY, WE CAN BUY
+Dialogue: 0,0:04:37.35,0:04:38.44,Default,,0,0,0,,ENOUGH BOOKS FOR THE REST OF
+Dialogue: 0,0:04:38.54,0:04:39.34,Default,,0,0,0,,THE YEAR.
+Dialogue: 0,0:04:39.43,0:04:40.55,Default,,0,0,0,,SO WHO'S READY TO GIVE THEIR
+Dialogue: 0,0:04:40.65,0:04:43.82,Default,,0,0,0,,ALL FOR GOOD OLD CDMS?
+Dialogue: 0,0:04:46.24,0:04:47.46,Default,,0,0,0,,THE TOP SELLERS GET A FUN
+Dialogue: 0,0:04:47.55,0:04:48.83,Default,,0,0,0,,SQUEAKY TOY.
+Dialogue: 0,0:04:48.93,0:04:50.51,Default,,0,0,0,,[SQUEAKING]
+Dialogue: 0,0:04:57.59,0:04:58.55,Default,,0,0,0,,>> GRAB A TUB, ADAM.
+Dialogue: 0,0:04:58.65,0:05:00.15,Default,,0,0,0,,WE GOT TO GO TO WORK TO SAVE
+Dialogue: 0,0:05:00.24,0:05:01.17,Default,,0,0,0,,OUR FUTURES!
+Dialogue: 0,0:05:01.27,0:05:02.17,Default,,0,0,0,,>> NO WAY.
+Dialogue: 0,0:05:02.26,0:05:02.96,Default,,0,0,0,,I HATE THESE SCHOOL
+Dialogue: 0,0:05:03.06,0:05:03.86,Default,,0,0,0,,SALES DRIVES.
+Dialogue: 0,0:05:03.95,0:05:05.81,Default,,0,0,0,,IT'S LIKE FORCED CHILD LABOR.
+Dialogue: 0,0:05:05.90,0:05:07.27,Default,,0,0,0,,THEY CAN'T MAKE US DO IT.
+Dialogue: 0,0:05:07.37,0:05:08.43,Default,,0,0,0,,IT'S NOT A REQUIREMENT
+Dialogue: 0,0:05:08.52,0:05:09.26,Default,,0,0,0,,OR ANYTHING.
+Dialogue: 0,0:05:09.35,0:05:10.76,Default,,0,0,0,,>> TRUE, MR. LYON.
+Dialogue: 0,0:05:10.86,0:05:12.40,Default,,0,0,0,,WE'D NEVER FORCE YOU TO HELP
+Dialogue: 0,0:05:12.49,0:05:13.87,Default,,0,0,0,,SAVE THE SCHOOL.
+Dialogue: 0,0:05:13.96,0:05:14.89,Default,,0,0,0,,THAT'S WHY WE HAVE AN
+Dialogue: 0,0:05:14.98,0:05:16.42,Default,,0,0,0,,ALTERNATIVE PROGRAM FOR THOSE
+Dialogue: 0,0:05:16.52,0:05:18.47,Default,,0,0,0,,ICONOCLASTIC RAPSCALLIONS WHO
+Dialogue: 0,0:05:18.56,0:05:19.68,Default,,0,0,0,,DON'T WISH TO PARTICIPATE IN THE
+Dialogue: 0,0:05:19.78,0:05:22.50,Default,,0,0,0,,ANNUAL FUNDRAISER.
+Dialogue: 0,0:05:22.59,0:05:23.74,Default,,0,0,0,,>> OH, WELL.
+Dialogue: 0,0:05:23.84,0:05:25.86,Default,,0,0,0,,IT'S BETTER THAN SELLING CANDY.
+Dialogue: 0,0:05:25.95,0:05:26.81,Default,,0,0,0,,>> HEY, LYON.
+Dialogue: 0,0:05:26.91,0:05:27.87,Default,,0,0,0,,THE HEALTH DEPARTMENT SAY WE GOT
+Dialogue: 0,0:05:27.96,0:05:28.79,Default,,0,0,0,,TO KEEP THE HAIR OUT OF
+Dialogue: 0,0:05:28.89,0:05:29.85,Default,,0,0,0,,THE KITCHEN.
+Dialogue: 0,0:05:29.94,0:05:32.37,Default,,0,0,0,,>> UM, I'M WEARING A HAIR NET.
+Dialogue: 0,0:05:32.47,0:05:33.43,Default,,0,0,0,,>> HA HA, CHILD.
+Dialogue: 0,0:05:33.52,0:05:34.61,Default,,0,0,0,,NOT THAT HAIR.
+Dialogue: 0,0:05:34.71,0:05:36.18,Default,,0,0,0,,THIS HAIR.
+Dialogue: 0,0:05:36.27,0:05:38.64,Default,,0,0,0,,>> AAH!
+Dialogue: 0,0:05:38.73,0:05:40.46,Default,,0,0,0,,I GUESS SELLING CANDY
+Dialogue: 0,0:05:40.56,0:05:42.10,Default,,0,0,0,,ISN'T SO BAD.
+Dialogue: 0,0:05:42.19,0:05:43.09,Default,,0,0,0,,[GASP]
+Dialogue: 0,0:05:43.18,0:05:44.36,Default,,0,0,0,,WE'RE SELLING CHOCOLATE COVERED
+Dialogue: 0,0:05:44.46,0:05:45.32,Default,,0,0,0,,GRUBS?
+Dialogue: 0,0:05:45.42,0:05:47.15,Default,,0,0,0,,WHO ON EARTH WOULD BUY THESE?
+Dialogue: 0,0:05:47.24,0:05:48.97,Default,,0,0,0,,>> CHOCOLATE COVERED GRUBS.
+Dialogue: 0,0:05:49.06,0:05:50.05,Default,,0,0,0,,[CRASH]
+Dialogue: 0,0:05:50.15,0:05:51.94,Default,,0,0,0,,I'LL TAKE A BOX RIGHT NOW.
+Dialogue: 0,0:05:52.03,0:05:54.27,Default,,0,0,0,,HEY, WHAT IF I BUY ALL OF YOUR
+Dialogue: 0,0:05:54.37,0:05:55.87,Default,,0,0,0,,GRUBS AND YOU BUY ALL OF MINE?
+Dialogue: 0,0:05:55.96,0:05:57.05,Default,,0,0,0,,THAT WAY WE'LL BE DONE WITH THIS
+Dialogue: 0,0:05:57.15,0:05:58.81,Default,,0,0,0,,SALES BUSINESS ONCE AND FOR ALL.
+Dialogue: 0,0:05:58.91,0:05:59.90,Default,,0,0,0,,>> BUT I DON'T HAVE ANY MONEY.
+Dialogue: 0,0:05:59.99,0:06:00.53,Default,,0,0,0,,>> WHAT DO YOU MEAN?
+Dialogue: 0,0:06:00.63,0:06:01.75,Default,,0,0,0,,YOU GOT A BUCK RIGHT THERE
+Dialogue: 0,0:06:01.85,0:06:06.26,Default,,0,0,0,,IN YOUR GRUBBY, LITTLE HAND.
+Dialogue: 0,0:06:06.35,0:06:07.47,Default,,0,0,0,,>> AND YOU THOUGHT YOU COULDN'T
+Dialogue: 0,0:06:07.57,0:06:09.04,Default,,0,0,0,,COME UP WITH A GOOD PLAN.
+Dialogue: 0,0:06:09.13,0:06:10.15,Default,,0,0,0,,CARE TO PURCHASE SOME
+Dialogue: 0,0:06:10.25,0:06:11.15,Default,,0,0,0,,CANDY, MISTER?
+Dialogue: 0,0:06:11.24,0:06:12.36,Default,,0,0,0,,>> WELL, AREN'T YOU A MOTIVATED
+Dialogue: 0,0:06:12.46,0:06:13.26,Default,,0,0,0,,LITTLE FELLOW.
+Dialogue: 0,0:06:13.35,0:06:14.28,Default,,0,0,0,,I DON'T MIND IF I DO.
+Dialogue: 0,0:06:14.38,0:06:16.27,Default,,0,0,0,,>> THAT'LL BE $1.00, PLEASE.
+Dialogue: 0,0:06:16.36,0:06:17.22,Default,,0,0,0,,>> WELL, IT JUST SO HAPPENS
+Dialogue: 0,0:06:17.32,0:06:21.96,Default,,0,0,0,,THAT I HAVE ONE RIGHT HERE.
+Dialogue: 0,0:06:22.05,0:06:23.65,Default,,0,0,0,,>> AND HERE'S MY LAST ONE.
+Dialogue: 0,0:06:23.74,0:06:25.53,Default,,0,0,0,,I'M SOLD OUT.
+Dialogue: 0,0:06:25.63,0:06:26.94,Default,,0,0,0,,>> AS AM I.
+Dialogue: 0,0:06:27.04,0:06:28.93,Default,,0,0,0,,WHEW. CAPITALISM'S EXHAUSTING.
+Dialogue: 0,0:06:29.02,0:06:30.62,Default,,0,0,0,,>> YEAH, BUT AT LEAST WE'RE DONE
+Dialogue: 0,0:06:30.71,0:06:31.93,Default,,0,0,0,,SELLING THIS JUNK.
+Dialogue: 0,0:06:32.02,0:06:33.17,Default,,0,0,0,,>> AND LOOK AT ALL THE MONEY
+Dialogue: 0,0:06:33.27,0:06:37.23,Default,,0,0,0,,WE MADE FOR DEAR, OLD CHUCKY D.
+Dialogue: 0,0:06:37.33,0:06:38.83,Default,,0,0,0,,>> SHALL WE HIT THE SUPERMARKET
+Dialogue: 0,0:06:38.93,0:06:39.60,Default,,0,0,0,,PARKING LOT?
+Dialogue: 0,0:06:39.70,0:06:42.87,Default,,0,0,0,,>> SOUNDS LIKE A PLAN.
+Dialogue: 0,0:06:45.90,0:06:47.02,Default,,0,0,0,,>> EXCUSE ME, SIR,
+Dialogue: 0,0:06:47.11,0:06:49.25,Default,,0,0,0,,WOULD YOU LIKE TO--
+Dialogue: 0,0:06:49.35,0:06:50.47,Default,,0,0,0,,HELLO, MA'AM.
+Dialogue: 0,0:06:50.57,0:06:51.34,Default,,0,0,0,,WOULD YOU CARE TO--
+Dialogue: 0,0:06:51.43,0:06:52.55,Default,,0,0,0,,>> I'LL GET YOU ON THE WAY OUT.
+Dialogue: 0,0:06:52.64,0:06:53.98,Default,,0,0,0,,>> HOW ABOUT YOU, SIR?
+Dialogue: 0,0:06:54.08,0:06:55.81,Default,,0,0,0,,THIS ISN'T GOING SO GREAT.
+Dialogue: 0,0:06:55.90,0:06:57.31,Default,,0,0,0,,>> HEY, LADY, YOU PROMISED TO
+Dialogue: 0,0:06:57.41,0:06:58.98,Default,,0,0,0,,BUY A BOX ON THE WAY OUT.
+Dialogue: 0,0:06:59.07,0:07:00.32,Default,,0,0,0,,>> AAH!
+Dialogue: 0,0:07:00.41,0:07:02.46,Default,,0,0,0,,>> YEAH, YOU BETTER RUN!
+Dialogue: 0,0:07:02.55,0:07:03.61,Default,,0,0,0,,UHH!
+Dialogue: 0,0:07:03.70,0:07:04.63,Default,,0,0,0,,>> WE GOT TO WORK ON YOUR
+Dialogue: 0,0:07:04.73,0:07:06.74,Default,,0,0,0,,PEOPLE SKILLS.
+Dialogue: 0,0:07:13.26,0:07:14.00,Default,,0,0,0,,>> WHAT DO YOU THINK
+Dialogue: 0,0:07:14.09,0:07:15.53,Default,,0,0,0,,YOU'RE DOING?
+Dialogue: 0,0:07:15.63,0:07:16.75,Default,,0,0,0,,>> WE'RE SELLING DELICIOUS,
+Dialogue: 0,0:07:16.84,0:07:17.86,Default,,0,0,0,,CRUNCHY, CHOCOLATE COVERED GRUBS
+Dialogue: 0,0:07:17.96,0:07:18.73,Default,,0,0,0,,FOR SCHOOL.
+Dialogue: 0,0:07:18.82,0:07:19.78,Default,,0,0,0,,WANT A BOX?
+Dialogue: 0,0:07:19.88,0:07:20.68,Default,,0,0,0,,>> HEH HEH.
+Dialogue: 0,0:07:20.78,0:07:22.41,Default,,0,0,0,,SURE.
+Dialogue: 0,0:07:22.50,0:07:24.55,Default,,0,0,0,,[CRASH]
+Dialogue: 0,0:07:24.64,0:07:25.79,Default,,0,0,0,,>> HEH HEH. HEH.
+Dialogue: 0,0:07:25.89,0:07:27.87,Default,,0,0,0,,AAH!
+Dialogue: 0,0:07:27.97,0:07:29.54,Default,,0,0,0,,>> THIS IS OUR TURF.
+Dialogue: 0,0:07:29.63,0:07:30.81,Default,,0,0,0,,YOU SHOW YOUR FACE AROUND HERE
+Dialogue: 0,0:07:30.91,0:07:35.71,Default,,0,0,0,,AGAIN AND YOU'RE GONNA PAY.
+Dialogue: 0,0:07:35.80,0:07:36.70,Default,,0,0,0,,HEY, LADY!
+Dialogue: 0,0:07:36.79,0:07:38.39,Default,,0,0,0,,YOU WANT TO BUY SOME COOKIES?
+Dialogue: 0,0:07:38.49,0:07:40.06,Default,,0,0,0,,>> I'LL DO WHATEVER YOU SAY.
+Dialogue: 0,0:07:40.15,0:07:44.47,Default,,0,0,0,,>> THANK YOU VERY MUCH, MA'AM.
+Dialogue: 0,0:07:46.54,0:07:48.30,Default,,0,0,0,,>> THOSE GIRLS ARE VERY POLITE.
+Dialogue: 0,0:07:48.40,0:07:50.54,Default,,0,0,0,,>> AND VERY PERSUASIVE.
+Dialogue: 0,0:07:50.63,0:07:51.56,Default,,0,0,0,,MAYBE WE SHOULD BE
+Dialogue: 0,0:07:51.66,0:07:52.59,Default,,0,0,0,,MORE LIKE THEM.
+Dialogue: 0,0:07:52.68,0:07:53.35,Default,,0,0,0,,>> OK.
+Dialogue: 0,0:07:53.45,0:07:54.12,Default,,0,0,0,,I KNOW A GREAT PLACE
+Dialogue: 0,0:07:54.21,0:07:56.00,Default,,0,0,0,,THAT SELLS REALLY CUTE UNIFORMS.
+Dialogue: 0,0:07:56.10,0:07:57.38,Default,,0,0,0,,>> NOT THAT.
+Dialogue: 0,0:07:57.47,0:07:58.94,Default,,0,0,0,,I MEAN WE NEED A GIMMICK.
+Dialogue: 0,0:07:59.04,0:08:00.32,Default,,0,0,0,,SOME WAY TO MAKE PEOPLE BUY
+Dialogue: 0,0:08:00.42,0:08:01.76,Default,,0,0,0,,JUST SO WE'LL LEAVE THEM ALONE.
+Dialogue: 0,0:08:01.85,0:08:04.28,Default,,0,0,0,,>> BUT HOW ARE WE GONNA DO THAT?
+Dialogue: 0,0:08:04.38,0:08:06.24,Default,,0,0,0,,WE'RE ADORABLE.
+Dialogue: 0,0:08:06.33,0:08:07.26,Default,,0,0,0,,WHY WOULD ANYONE WANT US TO
+Dialogue: 0,0:08:07.35,0:08:08.25,Default,,0,0,0,,LEAVE 'EM ALONE?
+Dialogue: 0,0:08:08.34,0:08:08.92,Default,,0,0,0,,WHAT THE?
+Dialogue: 0,0:08:09.01,0:08:10.42,Default,,0,0,0,,WELL, WILL YOU LOOK AT THAT?
+Dialogue: 0,0:08:10.52,0:08:12.44,Default,,0,0,0,,OLD JAKEY'S STRUCK GOLD
+Dialogue: 0,0:08:12.53,0:08:13.97,Default,,0,0,0,,[CHEWING]
+Dialogue: 0,0:08:14.07,0:08:16.76,Default,,0,0,0,,[BLOWING]
+Dialogue: 0,0:08:16.85,0:08:17.75,Default,,0,0,0,,EEE!
+Dialogue: 0,0:08:17.84,0:08:21.10,Default,,0,0,0,,>> YOU ARE SO DISGUSTING.
+Dialogue: 0,0:08:21.19,0:08:23.46,Default,,0,0,0,,THAT'S IT!
+Dialogue: 0,0:08:23.56,0:08:25.86,Default,,0,0,0,,[RINGS DOORBELL]
+Dialogue: 0,0:08:29.48,0:08:31.62,Default,,0,0,0,,[SNORTS, SWALLOWS]
+Dialogue: 0,0:08:31.71,0:08:33.25,Default,,0,0,0,,AHH.
+Dialogue: 0,0:08:33.34,0:08:35.07,Default,,0,0,0,,>> [MUFFLED]
+Dialogue: 0,0:08:35.17,0:08:36.39,Default,,0,0,0,,>> I'LL GO AWAY IF YOU BUY
+Dialogue: 0,0:08:36.48,0:08:40.64,Default,,0,0,0,,SOME CANDY.
+Dialogue: 0,0:08:40.73,0:08:43.51,Default,,0,0,0,,[RINGS DOORBELL]
+Dialogue: 0,0:08:43.60,0:08:45.58,Default,,0,0,0,,>> [INHALES]
+Dialogue: 0,0:08:45.68,0:08:50.00,Default,,0,0,0,,[BLOWS]
+Dialogue: 0,0:08:50.09,0:08:50.83,Default,,0,0,0,,IF YOU BUY SOME CANDY,
+Dialogue: 0,0:08:50.93,0:08:55.69,Default,,0,0,0,,I'LL LEAVE.
+Dialogue: 0,0:08:55.78,0:08:58.79,Default,,0,0,0,,[RINGS DOORBELL]
+Dialogue: 0,0:08:58.89,0:08:59.90,Default,,0,0,0,,>> AHH.
+Dialogue: 0,0:09:09.79,0:09:11.36,Default,,0,0,0,,>> [SLURPING]
+Dialogue: 0,0:09:11.45,0:09:16.15,Default,,0,0,0,,[BURP]
+Dialogue: 0,0:09:16.24,0:09:17.10,Default,,0,0,0,,[BURP]
+Dialogue: 0,0:09:21.90,0:09:25.06,Default,,0,0,0,,>> [BREATHING HEAVILY]
+Dialogue: 0,0:09:30.95,0:09:33.28,Default,,0,0,0,,>> [SNIFFS]
+Dialogue: 0,0:09:33.38,0:09:35.33,Default,,0,0,0,,[MUFFLED]
+Dialogue: 0,0:09:35.42,0:09:38.49,Default,,0,0,0,,>> [BREATHING HEAVILY]
+Dialogue: 0,0:09:38.59,0:09:40.09,Default,,0,0,0,,>> [MOANING]
+Dialogue: 0,0:09:40.19,0:09:42.08,Default,,0,0,0,,>> WELL, WE DID IT, JAKE.
+Dialogue: 0,0:09:42.17,0:09:43.64,Default,,0,0,0,,>> YOU KNOW, ALL THIS SELLING
+Dialogue: 0,0:09:43.74,0:09:44.99,Default,,0,0,0,,HAS MADE ME KIND OF HUNGRY.
+Dialogue: 0,0:09:45.08,0:09:45.98,Default,,0,0,0,,WANT TO GRAB A SNACK?
+Dialogue: 0,0:09:46.07,0:09:48.05,Default,,0,0,0,,>> SURE. I COULD GO FOR A SNACK.
+Dialogue: 0,0:09:48.15,0:09:51.00,Default,,0,0,0,,WHERE ARE WE, ANYWAY?
+Dialogue: 0,0:09:51.09,0:09:53.39,Default,,0,0,0,,UH-OH.
+Dialogue: 0,0:09:53.49,0:09:55.28,Default,,0,0,0,,>> WELL, WELL.
+Dialogue: 0,0:09:55.37,0:09:57.61,Default,,0,0,0,,LOOKY WHAT WE HAVE HERE.
+Dialogue: 0,0:09:57.71,0:09:58.51,Default,,0,0,0,,>> HEH HEH.
+Dialogue: 0,0:09:58.60,0:09:59.75,Default,,0,0,0,,HIYA, LADIES.
+Dialogue: 0,0:09:59.85,0:10:00.78,Default,,0,0,0,,>> NOW, I THOUGHT I WAS
+Dialogue: 0,0:10:00.87,0:10:02.28,Default,,0,0,0,,PRETTY CLEAR.
+Dialogue: 0,0:10:02.37,0:10:03.91,Default,,0,0,0,,THIS IS OUR TURF.
+Dialogue: 0,0:10:04.00,0:10:05.12,Default,,0,0,0,,SO YOU BETTER BE WANTIN'
+Dialogue: 0,0:10:05.22,0:10:06.05,Default,,0,0,0,,SOME COOKIES.
+Dialogue: 0,0:10:06.15,0:10:07.65,Default,,0,0,0,,>> YEAH, YEAH, COOKIES.
+Dialogue: 0,0:10:07.74,0:10:09.18,Default,,0,0,0,,UH, WE CAME TO BUY COOKIES.
+Dialogue: 0,0:10:09.28,0:10:09.95,Default,,0,0,0,,>> UH, ONE BOX OF
+Dialogue: 0,0:10:10.05,0:10:11.27,Default,,0,0,0,,FUDGY BOTTOMS, PLEASE.
+Dialogue: 0,0:10:11.36,0:10:12.61,Default,,0,0,0,,>> YOU HEARD 'EM, GIRLS.
+Dialogue: 0,0:10:12.70,0:10:16.57,Default,,0,0,0,,GIVE 'EM SOME COOKIES.
+Dialogue: 0,0:10:16.66,0:10:18.96,Default,,0,0,0,,[PUNCHING]
+Dialogue: 0,0:10:19.06,0:10:20.31,Default,,0,0,0,,>> THANK YOU VERY MUCH,
+Dialogue: 0,0:10:20.40,0:10:21.14,Default,,0,0,0,,GENTLEMEN.
+Dialogue: 0,0:10:21.23,0:10:23.82,Default,,0,0,0,,[SNAPS FINGERS]
+Dialogue: 0,0:10:23.92,0:10:26.16,Default,,0,0,0,,>> THEY'RE SO POLITE.
+Dialogue: 0,0:10:26.25,0:10:28.62,Default,,0,0,0,,YOU GONNA EAT THAT FUDGY BOTTOM?
+Dialogue: 0,0:10:28.71,0:10:30.29,Default,,0,0,0,,[SQUEAKING]
+Dialogue: 0,0:10:33.67,0:10:35.30,Default,,0,0,0,,>> WELL, THE FUNDRAISER
+Dialogue: 0,0:10:35.40,0:10:37.48,Default,,0,0,0,,WAS A ROUSING SUCCESS.
+Dialogue: 0,0:10:37.57,0:10:39.20,Default,,0,0,0,,HUZZAH TO EVERYONE,
+Dialogue: 0,0:10:39.30,0:10:43.62,Default,,0,0,0,,OR SHOULD I SAY MOST EVERYONE.
+Dialogue: 0,0:10:45.08,0:10:47.41,Default,,0,0,0,,>> BE GENTLE, NOW.
+Dialogue: 0,0:10:47.51,0:10:48.37,Default,,0,0,0,,I DON'T WANT TO GET
+Dialogue: 0,0:10:48.47,0:10:50.34,Default,,0,0,0,,FOLLICLEITIS.
+Dialogue: 0,0:10:53.59,0:10:54.45,Default,,0,0,0,,>> [GRUNTING]
+Dialogue: 0,0:10:54.55,0:10:57.71,Default,,0,0,0,,>> [AHCHOO]
+Dialogue: 0,0:10:57.81,0:11:00.24,Default,,0,0,0,,[THUMP]
+Dialogue: 0,0:11:00.33,0:11:02.25,Default,,0,0,0,,>> [INHALES]
+Dialogue: 0,0:11:02.35,0:11:04.81,Default,,0,0,0,,[BLOWS]
+Dialogue: 0,0:11:04.90,0:11:05.76,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:11:05.86,0:11:07.68,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:11:07.78,0:11:08.64,Default,,0,0,0,,[CAPTIONED BY THE NATIONAL
+Dialogue: 0,0:11:08.74,0:11:09.60,Default,,0,0,0,,CAPTIONING INSTITUTE
+Dialogue: 0,0:11:09.70,0:11:12.43,Default,,0,0,0,,--www.ncicap.org--]
+Dialogue: 0,0:11:28.62,0:11:29.58,Default,,0,0,0,,>> AAH!
